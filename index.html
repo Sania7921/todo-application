@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>A little progress every day ♡</p>
+    </header>
+
+    <main>
+
+        <!-- Add Task Section -->
+        <section aria-labelledby="add-task-heading">
+
+            <h2 id="add-task-heading">Add a New Task</h2>
+
+            <form>
+
+                <div>
+                    <label for="task-title">Task Title</label>
+                    <input
+                        type="text"
+                        id="task-title"
+                        name="task-title"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="due-date">Due Date</label>
+                    <input
+                        type="date"
+                        id="due-date"
+                        name="due-date"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="priority">Priority</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <button type="button">Add Task</button>
+
+            </form>
+
+        </section>
+
+        <!-- Task List Section -->
+        <section aria-labelledby="tasks-heading">
+
+            <h2 id="tasks-heading">Your Tasks</h2>
+
+            <!-- Filter Buttons -->
+            <nav aria-label="Task filters">
+                <button type="button" class="filter-btn active">
+                    All
+                </button>
+
+                <button type="button" class="filter-btn">
+                    Active
+                </button>
+
+                <button type="button" class="filter-btn">
+                    Completed
+                </button>
+            </nav>
+
+            <!-- Sample Tasks -->
+            <ul class="task-list">
+
+                <!-- Task 1 -->
+                <li class="task-item">
+
+                    <input type="checkbox" id="task-1">
+
+                    <div class="task-info">
+                        <label for="task-1" class="task-title">
+                            Complete HTML assignment
+                        </label>
+
+                        <span class="priority high">High</span>
+
+                        <time datetime="2027-01-05">
+                            Jan 5, 2027
+                        </time>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button">Edit</button>
+                        <button type="button">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 2 -->
+                <li class="task-item">
+
+                    <input type="checkbox" id="task-2">
+
+                    <div class="task-info">
+                        <label for="task-2" class="task-title">
+                            Read 20 pages of a book
+                        </label>
+
+                        <span class="priority low">Low</span>
+
+                        <time datetime="2027-01-06">
+                            Jan 6, 2027
+                        </time>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button">Edit</button>
+                        <button type="button">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 3: Completed -->
+                <li class="task-item completed">
+
+                    <input type="checkbox" id="task-3" checked>
+
+                    <div class="task-info">
+                        <label for="task-3" class="task-title">
+                            Organize study notes
+                        </label>
+
+                        <span class="priority medium">Medium</span>
+
+                        <time datetime="2027-01-03">
+                            Jan 3, 2027
+                        </time>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button">Edit</button>
+                        <button type="button">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 4 -->
+                <li class="task-item">
+
+                    <input type="checkbox" id="task-4">
+
+                    <div class="task-info">
+                        <label for="task-4" class="task-title">
+                            Practice CSS layouts
+                        </label>
+
+                        <span class="priority high">High</span>
+
+                        <time datetime="2027-01-07">
+                            Jan 7, 2027
+                        </time>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button">Edit</button>
+                        <button type="button">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 5: Completed -->
+                <li class="task-item completed">
+
+                    <input type="checkbox" id="task-5" checked>
+
+                    <div class="task-info">
+                        <label for="task-5" class="task-title">
+                            Plan weekly goals
+                        </label>
+
+                        <span class="priority low">Low</span>
+
+                        <time datetime="2027-01-02">
+                            Jan 2, 2027
+                        </time>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button">Edit</button>
+                        <button type="button">Delete</button>
+                    </div>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ♡ | My Daily Tasks</p>
+    </footer>
+
+</body>
+</html>
