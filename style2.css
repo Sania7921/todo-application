@@ -1,0 +1,96 @@
+/*13. RESPONSIVE DESIGN*/
+
+@media (max-width: 599px) {
+
+    /* Header */
+
+    header {
+        padding: 30px 15px 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    /* Main Container */
+
+    main {
+        padding: 15px;
+    }
+
+    /* Cards */
+
+    section {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    /* Stack Form Fields */
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    form div {
+        width: 100%;
+        flex: auto;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+    /* Filter Buttons */
+
+    nav {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 10px;
+    }
+
+    /* Stack Task Rows */
+
+    .task-item {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .task-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .task-title {
+        font-size: 15px;
+    }
+
+    /* Task Actions */
+
+    .task-actions {
+        width: 100%;
+    }
+
+    .task-actions button {
+        flex: 1;
+    }
+
+    /* Footer */
+
+    footer {
+        font-size: 12px;
+    }
+
+}
+    
